@@ -1,0 +1,26 @@
+ProductID,ProductName,Category,UnitPrice,UnitCost
+P001,Smartphone,Electronics,18000,15480.0
+P002,Laptop,Electronics,55000,48400.0
+P003,Tablet,Electronics,24000,20400.0
+P004,Headphones,Electronics,3500,2450.0
+P005,Smartwatch,Electronics,6000,4500.0
+P006,Office Chair,Furniture,9000,6480.0
+P007,Standing Desk,Furniture,22000,15400.0
+P008,Bookshelf,Furniture,7000,4760.0
+P009,Sofa,Furniture,35000,25900.0
+P010,Bed Frame,Furniture,18000,13140.0
+P011,Air Fryer,Home Appliances,6500,4940.0
+P012,Microwave,Home Appliances,9500,7790.0
+P013,Vacuum Cleaner,Home Appliances,12000,9360.0
+P014,Mixer Grinder,Home Appliances,4500,3240.0
+P015,Water Purifier,Home Appliances,13000,9750.0
+P016,Sneakers,Fashion,4200,2520.0
+P017,Jacket,Fashion,3800,2204.0
+P018,Backpack,Fashion,2200,1210.0
+P019,Sunglasses,Fashion,2800,1400.0
+P020,Watch,Fashion,7500,4650.0
+P021,Printer,Office Supplies,11000,9240.0
+P022,Notebook Pack,Office Supplies,450,292.5
+P023,Pen Set,Office Supplies,350,210.0
+P024,Monitor Stand,Office Supplies,1800,1116.0
+P025,Shredder,Office Supplies,8500,6460.0
